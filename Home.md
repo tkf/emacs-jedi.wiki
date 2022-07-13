@@ -1,5 +1,7 @@
 Welcome to the emacs-jedi wiki!
 
+Both emacs-jedi and jedi-company uses jedi-core.
+
 # jedi-core configuration without jedi:install-server (manually installed jedi library) (Gentoo):
 - emerge dev-python/jedi
 - pip install epc --user
