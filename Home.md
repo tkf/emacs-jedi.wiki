@@ -1,0 +1,5 @@
+Welcome to the emacs-jedi wiki!
+
+jedi-core configuration without jedi:install-server (manually installed jedi library):
+- pip install epc --user
+- in .emkacs: (setq jedi:python-environment-default-root-name "/usr/lib/python3.10/site-packages/")
