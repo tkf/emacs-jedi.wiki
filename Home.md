@@ -10,9 +10,10 @@ epc==0.0.5 --hash=sha512:e2b75850e39bb0f3c16f5b84f55dec675a8fe2b61ff5fd55704ef67
 sexpdata==0.0.3 --hash=sha512:419fa731fb0b953c404a71f1b5f88777546405618913b1d2e4abab7a876d285d43cd035addffb9d221571214e00151e908e8ef6b99295dacee8ca3f4c8ba942e
 ```
 
+`pip install --no-cache-dir --no-binary=:all: --require-hashes --user -r requirements.txt`
 
 .emacs: 
 ```elisp
 (with-eval-after-load 'jedi-core
-  (setq jedi:environment-virtualenv (list (expand-file-name "/home/u/.local/lib/python3.10/site-packages"))))
+  (setq jedi:environment-virtualenv (list (expand-file-name "/home/<user>/.local/lib/python3.10/site-packages"))))
 ```
