@@ -1,5 +1,10 @@
 # jedi-core configuration without jedi:install-server, pinned versions of dependencies with hash checking
-Both emacs-jedi and jedi-company uses jedi-core.
+Both emacs-jedi and jedi-company uses jedi-core. jedi-core have reqirements in .emacs.d/elpa/jedi-core-0.2.8/setup.py . This versions is not pinned and jedi:install-server couse pip to install unsecure binary packages of last versions. According to https://pip.pypa.io/en/latest/topics/secure-installs/ versions must be pinned and hashes should be checked.
+```
+"jedi>=0.11.0",
+"epc>=0.0.4",
+"argparse"
+```
 
 requirements.txt
 
