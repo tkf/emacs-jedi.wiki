@@ -12,7 +12,7 @@ sexpdata==0.0.3 --hash=sha512:419fa731fb0b953c404a71f1b5f88777546405618913b1d2e4
 
 
 n .emacs: 
-`(add-hook 'python-mode-hook 'jedi:setup)`
-`(with-eval-after-load 'jedi-core`
-  `(setq jedi:environment-virtualenv (list (expand-file-name "/home/u/.local/lib/python3.10/site-packages")))`
-`)`
+```elisp
+(with-eval-after-load 'jedi-core
+  (setq jedi:environment-virtualenv (list (expand-file-name "/home/u/.local/lib/python3.10/site-packages"))))
+```
