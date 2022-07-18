@@ -1,4 +1,4 @@
-### jedi-core configuration without jedi:install-server (manually installed jedi library) (Gentoo):
+### jedi-core configuration without jedi:install-server - pinned versions with hash checking:
 Both emacs-jedi and jedi-company uses jedi-core.
 
 requirements.txt
