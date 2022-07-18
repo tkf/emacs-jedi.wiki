@@ -5,6 +5,7 @@ Both emacs-jedi and jedi-company uses jedi-core. jedi-core have reqirements in .
 "epc>=0.0.4",
 "argparse"
 ```
+We can do it if we will not call jedi:install-server and install dependencies manually as follows.
 
 requirements.txt
 
