@@ -1,4 +1,4 @@
-### jedi-core configuration without jedi:install-server - pinned versions with hash checking:
+# jedi-core configuration without jedi:install-server, pinned versions of dependencies with hash checking
 Both emacs-jedi and jedi-company uses jedi-core.
 
 requirements.txt
