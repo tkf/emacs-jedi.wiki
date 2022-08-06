@@ -25,7 +25,7 @@ sexpdata==0.0.3 --hash=sha512:419fa731fb0b953c404a71f1b5f88777546405618913b1d2e4
 ```
 
 
-# show-doc useful configuration
+# show-doc open/close by one key
 ```elisp
 (with-eval-after-load 'jedi-core
   (local-set-key (kbd "C-q") '(lambda ()
