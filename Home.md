@@ -23,3 +23,18 @@ sexpdata==0.0.3 --hash=sha512:419fa731fb0b953c404a71f1b5f88777546405618913b1d2e4
 (with-eval-after-load 'jedi-core
   (setq jedi:environment-virtualenv (list (expand-file-name "/home/<user>/.local/lib/python3.10/site-packages"))))
 ```
+
+
+# show-doc useful configuration
+```elisp
+(with-eval-after-load 'jedi-core
+  (local-set-key (kbd "C-q") '(lambda ()
+				(interactive)
+				(if (null (one-window-p))
+				  ;; then
+				  (delete-other-windows)
+				  ;; else
+				  (jedi:show-doc))
+				))
+)
+```
