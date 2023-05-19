@@ -26,7 +26,7 @@ git checkout v0.0.5
 cp -r python-epc/epc ~/.local/lib/python3.11/site-packages/
 git clone https://github.com/jd-boyd/sexpdata.git
 git checkout v1.0.0
-cp -r sexpdata ~/.local/lib/python3.11/site-packages/
+cp sexpdata/sexpdata.py ~/.local/lib/python3.11/site-packages/
 export PATH=$PATH:/home/u/.local/lib/python3.11/site-packages
 ```
 
